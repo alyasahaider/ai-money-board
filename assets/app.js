@@ -42,9 +42,9 @@ function isOpen(o) {
   return d === null || d >= 0;
 }
 function isNew(o) {
-  // "New" = the opportunity opened (when the source says so) or was added here in the last 7 days.
-  var today = startOfToday();
-  var d = o.opened && parseDay(o.opened) <= today ? parseDay(o.opened) : parseDay(o.added);
+  // "New" = the organiser's own opening date is in the last 7 days. If we do not know it, we do not flag it.
+  if (!o.opened) return false;
+  var d = parseDay(o.opened), today = startOfToday();
   var age = (today - d) / DAY;
   return age >= 0 && age <= 7;
 }

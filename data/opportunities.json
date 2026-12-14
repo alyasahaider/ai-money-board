@@ -760,7 +760,7 @@
    "url": "https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-1826401",
    "source": "Unstop",
    "tags": [],
-   "opened": null,
+   "opened": "2026-11-25",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -787,7 +787,7 @@
    "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
    "source": "Unstop",
    "tags": [],
-   "opened": null,
+   "opened": "2026-12-04",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -817,7 +817,7 @@
    "tags": [
     "agents"
    ],
-   "opened": null,
+   "opened": "2026-12-10",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -847,7 +847,7 @@
    "tags": [
     "agents"
    ],
-   "opened": null,
+   "opened": "2026-11-27",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -877,7 +877,7 @@
    "tags": [
     "agents"
    ],
-   "opened": null,
+   "opened": "2026-11-29",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -904,7 +904,7 @@
    "url": "https://unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619",
    "source": "Unstop",
    "tags": [],
-   "opened": null,
+   "opened": "2026-12-10",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -933,7 +933,7 @@
    "tags": [
     "agents"
    ],
-   "opened": null,
+   "opened": "2026-12-07",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -963,7 +963,7 @@
    "tags": [
     "ML"
    ],
-   "opened": null,
+   "opened": "2026-12-02",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -994,7 +994,7 @@
     "agents",
     "evals"
    ],
-   "opened": null,
+   "opened": "2026-12-02",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -1024,7 +1024,7 @@
    "tags": [
     "quiz"
    ],
-   "opened": null,
+   "opened": "2026-11-28",
    "fee": "Free to enter",
    "added": "2026-12-14",
    "verified": "2026-12-14",
@@ -1813,6 +1813,1633 @@
    "verified": "2026-12-14",
    "link_checked": "2026-12-14",
    "link_status": 403
+  },
+  {
+   "id": "first-orbit-kepler",
+   "title": "First Orbit: Build using Kepler",
+   "organiser": "AI Charge Labs",
+   "category": "hackathon",
+   "payout": "First ₹20,000 cash + 1-year Kepler subscription (total value ₹80,000) · Second ₹10,000 + 6-month subscription · Third: 3-month subscription (value ₹15,000)",
+   "deadline": "2026-12-29",
+   "deadline_note": "Dec 29, 2026, 11:59pm IST",
+   "eligibility": "Open to students, solo builders and teams of 1 to 4. Bring your own AI model; build any app with Kepler.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
+   "source": "Unstop",
+   "opened": "2026-12-11",
+   "fee": "Free to enter (Unstop lists it as free)",
+   "tags": [
+    "vibe coding",
+    "agents",
+    "India"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "promptwars-aith-kanpur",
+   "title": "PromptWars x AITH Kanpur",
+   "organiser": "Dr. Ambedkar Institute of Technology for Divyangjan",
+   "category": "hackathon",
+   "payout": "Top 3 share a prize pool of ₹10,000",
+   "deadline": "2026-12-26",
+   "deadline_note": "Registration closes Dec 26, 2026, 5:30pm IST",
+   "eligibility": "Students (engineering, management, medical, law, arts, commerce, science); solo entry. You must register on Unstop and on Hack2Skill.",
+   "who": [
+    "student"
+   ],
+   "format": "in-person",
+   "city": "Kanpur",
+   "url": "https://unstop.com/hackathons/promptwars-x-aith-dr-ambedkar-institute-of-technology-for-divyangjan-1807596",
+   "source": "Unstop",
+   "opened": "2026-11-12",
+   "fee": "Free to enter (Unstop lists it as free)",
+   "tags": [
+    "prompting",
+    "India"
+   ],
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "amplify-your-ideas-aws",
+   "title": "Amplify Your Ideas Hackathon",
+   "organiser": "AWS Builder Center",
+   "category": "hackathon",
+   "payout": "$100,000 cash plus $50,000 AWS credits: five Category Champions $15,000 each, five Runners-up $5,000 each",
+   "cash_usd": 100000,
+   "deadline": "2027-01-15",
+   "deadline_note": "Jan 15, 2027, 11:59pm PST (opened Dec 7, 2026)",
+   "eligibility": "Builders 18+ with a builder.aws.com profile; some countries and AWS/Amazon employees excluded. Build a web app on the AWS Amplify free tier using the Amplify skill in the AWS Agent Toolkit.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas",
+   "source": "AWS Builder Center",
+   "opened": "2026-12-07",
+   "fee": "No entry fee stated on the page",
+   "tags": [
+    "agent toolkit",
+    "AWS"
+   ],
+   "city": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "callin-hackathon-jan-2027",
+   "title": "Callin.io Hackathon (January 2027 edition)",
+   "organiser": "Callin.io",
+   "category": "hackathon",
+   "payout": "$1,000 cash for first place, plus Callin.io credits for second and third ($1,000 cash and $1,500 credits in total)",
+   "cash_usd": 1000,
+   "deadline": "2027-01-10",
+   "deadline_note": "48-hour online event starting Fri Jan 8, 2027, 6pm; a new edition then runs every 60 days",
+   "eligibility": "Developers, students and anyone who builds with APIs, voice and automation. Aged 18+, solo or teams of up to 4.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://callin.io/hackathon",
+   "source": "Callin.io",
+   "fee": "No entry fee stated on the page",
+   "tags": [
+    "voice",
+    "agents"
+   ],
+   "city": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "edf-ai-vibecoding-2027",
+   "title": "AI Vibecoding Hackathon 2027",
+   "organiser": "Endangered Developers Foundation",
+   "category": "hackathon",
+   "payout": "Top prize $5,000 + matching AI credits · 2nd $2,000 + credits · 3rd $1,000 + credits (seven teams win prizes)",
+   "deadline": "2027-02-24",
+   "deadline_note": "Online Feb 21-25, 2027; idea due Feb 22, app due Feb 24",
+   "eligibility": "Open to anyone anywhere, solo or teams of up to 4. Applications that include an idea get preference.",
+   "who": [
+    "developer",
+    "creator"
+   ],
+   "format": "online",
+   "url": "https://endangered.dev/hackathon-AI-vibecoding-2027-Online",
+   "source": "Endangered Developers Foundation",
+   "tags": [
+    "vibe coding"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "bittensor-global-hackathon-2026",
+   "title": "2026 Bittensor Global Hackathon",
+   "organiser": "Bittensor (on HackQuest)",
+   "category": "hackathon",
+   "payout": "$17,000 total prize pool across 3 tracks",
+   "cash_usd": 17000,
+   "deadline": "2027-01-12",
+   "deadline_note": "Nov 27, 2026 to Jan 12, 2027 (UTC+8)",
+   "eligibility": "Online. Build a subnet, developer tools or an app on decentralised AI (Bittensor). Top Build-a-Subnet teams get fast-track consideration for incubation.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon",
+   "source": "HackQuest",
+   "opened": "2026-11-27",
+   "fee": "No entry fee stated on the page",
+   "tags": [
+    "web3 x AI",
+    "decentralised AI",
+    "agents"
+   ],
+   "city": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "beyond-the-prompt-2027",
+   "title": "Beyond the Prompt 2027",
+   "organiser": "Fundex Global",
+   "category": "hackathon",
+   "payout": "Prizes announced soon (amounts not yet stated)",
+   "deadline": "2027-01-23",
+   "deadline_note": "Registration closes Jan 23, 2027; hacking Jan 23-25",
+   "eligibility": "Free, online 48-hour AI and automation hackathon. Anyone 18+ can join; to compete for prizes each team needs one member who lives in Australia (team-matching is offered).",
+   "who": [
+    "developer",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://www.fundexglobal.vc/hackathon",
+   "source": "Fundex Global",
+   "tags": [
+    "automation",
+    "AI"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "united-hacks-v8",
+   "title": "United Hacks V8",
+   "organiser": "Hack United",
+   "category": "hackathon",
+   "payout": "$25k+ in prizes across all tracks",
+   "deadline": "2027-01-10",
+   "deadline_note": "Jan 8-10, 2027; submissions due Jan 10, 12:00pm EST",
+   "eligibility": "Ages 13+, anywhere on Earth; solo or teams of up to 4. Fully online. General track plus a secret theme (open theme, not AI-specific).",
+   "who": [
+    "student",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://unitedhacks.hackunited.org/",
+   "source": "Hack United",
+   "fee": "Free to enter (100% free per the page)",
+   "tags": [
+    "open theme"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "cosmo-hacks-2026",
+   "title": "Cosmo Hacks 2026",
+   "organiser": "Cosmo Hacks",
+   "category": "hackathon",
+   "payout": "$705 in cash (confirmed $700 pool; more to be added) plus sponsor credits",
+   "cash_usd": 705,
+   "deadline": "2027-01-18",
+   "deadline_note": "Dec 19, 2026 to Jan 18, 2027",
+   "eligibility": "Students aged 13+ (middle school to college), solo or teams of up to 4. Theme: tech for student or community life; AI tools allowed if disclosed.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://cosmohacks.devpost.com/",
+   "source": "Devpost",
+   "fee": "Free to enter",
+   "tags": [
+    "beginner",
+    "open theme"
+   ],
+   "city": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "kalpa-2026-deep-tech",
+   "title": "Kalpa 2026: Deep Tech Hackathon",
+   "organiser": "Kairos Creative",
+   "category": "hackathon",
+   "payout": "Grand Prize ₹1,50,000 · three Track Winners ₹75,000 each · three Special Awards ₹25,000 each; top teams invited to a Venture Lab with up to Rs 5 lakh capital",
+   "deadline": "2027-01-07",
+   "deadline_note": "Registration closes Jan 7, 2027, 11:59pm IST; 36 hours online",
+   "eligibility": "Researchers, PhD scholars, postdocs, faculty, research engineers, advanced students, and product/strategy people; solo or teams of up to 4. Tracks include AI for Materials Discovery.",
+   "who": [
+    "developer",
+    "student",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kairos-creative-1829531",
+   "source": "Unstop",
+   "opened": "2026-11-27",
+   "fee": "Free to enter (the page says so)",
+   "tags": [
+    "AI for science",
+    "India"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "neuraviz-ai-challenge",
+   "title": "NeuraViz AI Challenge 2026-27: submit an AI idea, no coding needed",
+   "organiser": "NeuraViz Technologies",
+   "category": "competition",
+   "payout": "1st ₹50,000 · 2nd ₹30,000 · 3rd ₹20,000 · ranks 4 to 8 ₹10,000 each",
+   "deadline": "2027-01-31",
+   "deadline_note": "Jan 31, 2027, 11:59pm IST",
+   "eligibility": "Anyone aged 18+ from any country; individual entry. No coding required: propose how AI could solve a real problem.",
+   "who": [
+    "creator",
+    "founder",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://unstop.com/competitions/neuraviz-ai-challenge-2026-submit-an-ai-idea-no-coding-needed-neuraviz-technologies-pvt-ltd-1810876",
+   "source": "Unstop",
+   "opened": "2026-11-14",
+   "fee": "Free to enter (the page says so)",
+   "tags": [
+    "ideas",
+    "no-code",
+    "India"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "gitam-national-ai-challenge-2027",
+   "title": "GITAM National AI Challenge 2027",
+   "organiser": "GITAM University",
+   "category": "competition",
+   "payout": "₹20 Lakh cash prize pool: 1st ₹9,00,000 · 2nd ₹6,00,000 · 3rd ₹3,00,000 · two Runners-Up ₹1,00,000 each",
+   "deadline": "2027-05-23",
+   "deadline_note": "Registration closes May 23, 2027",
+   "eligibility": "Class 11 and 12 students and undergraduate students across India; solo or teams of up to 4. Build AI-powered solutions to real-world problems.",
+   "who": [
+    "student"
+   ],
+   "format": "in-person",
+   "city": "GITAM University, India",
+   "url": "https://unstop.com/competitions/gitam-national-ai-challenge-2026-gitam-university-1748554",
+   "source": "Unstop",
+   "opened": "2026-09-03",
+   "fee": "Free to enter (Unstop lists it as free)",
+   "tags": [
+    "India",
+    "school students"
+   ],
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "liba-ai-storyboard-challenge",
+   "title": "AI Storyboard Challenge (Social Impact)",
+   "organiser": "LIBA Chennai (Chrysalis 2027)",
+   "category": "competition",
+   "payout": "1st ₹5,000 · 2nd ₹3,500 · 3rd ₹2,000",
+   "deadline": "2027-02-13",
+   "deadline_note": "Feb 13, 2027",
+   "eligibility": "Students (school and college streams listed), teams of 2 to 3. Build a Canva storyboard on how underprivileged students can start with AI in business.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "city": null,
+   "url": "https://unstop.com/competitions/ai-storyboard-challenge-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1846012",
+   "source": "Unstop",
+   "opened": "2026-12-06",
+   "fee": "Free to enter (Unstop lists it as free)",
+   "tags": [
+    "AI literacy",
+    "India"
+   ],
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "liba-attack-on-inequality",
+   "title": "AI: Attack on Inequality (online)",
+   "organiser": "LIBA Chennai (Chrysalis 2027)",
+   "category": "competition",
+   "payout": "1st ₹5,000 · 2nd ₹3,500 · 3rd ₹2,000",
+   "deadline": "2027-02-13",
+   "deadline_note": "Feb 13, 2027",
+   "eligibility": "Postgraduate and management students, teams of 2 to 3. Research an AI-era inequality, propose a solution, present an infographic.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "city": null,
+   "url": "https://unstop.com/competitions/attack-on-inequality-online-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1845584",
+   "source": "Unstop",
+   "opened": "2026-12-06",
+   "fee": "Free to enter (Unstop lists it as free)",
+   "tags": [
+    "policy",
+    "India"
+   ],
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "liba-ai-twin-beacons",
+   "title": "AI: Twin Beacons (AI video challenge)",
+   "organiser": "LIBA Chennai (Chrysalis 2027)",
+   "category": "competition",
+   "payout": "1st ₹10,000 · 2nd ₹7,000 · 3rd ₹5,000",
+   "deadline": "2027-02-13",
+   "deadline_note": "Feb 13, 2027",
+   "eligibility": "Students, teams of 2 to 3. Use AI to tell one community challenge twice in two 30-45 second videos (listed by Unstop as an offline event).",
+   "who": [
+    "student"
+   ],
+   "format": "in-person",
+   "city": "Chennai",
+   "url": "https://unstop.com/competitions/twin-beacons-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843907",
+   "source": "Unstop",
+   "opened": "2026-12-04",
+   "fee": "Free to enter (Unstop lists it as free)",
+   "tags": [
+    "AI video",
+    "India"
+   ],
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "pcbway-9th-design-contest",
+   "title": "PCBWay 9th Project Design Contest (Edge AI & IoT category and more)",
+   "organiser": "PCBWay",
+   "category": "competition",
+   "payout": "Cash: First Prize $2,000 (+$200 coupon) · Second $1,500 (+$100) · Third $800 (+$50) · Popular Design $100",
+   "deadline": "2027-01-24",
+   "deadline_note": "Submissions Sept 1, 2026 to Jan 24, 2027; review to Feb 25; results Mar 5, 2027",
+   "eligibility": "Makers, engineers and students worldwide, solo or in teams; original designs in any theme (Edge AI & IoT, Robotics, Power, Open Theme, Mechanical).",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://www.pcbway.com/activity/9th-project-design-contest.html",
+   "source": "PCBWay",
+   "opened": "2026-09-01",
+   "fee": "No entry fee stated on the page",
+   "tags": [
+    "edge AI",
+    "hardware"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "tindie-ai-hardware-challenge-2026",
+   "title": "AI Hardware Creative Challenge 2026",
+   "organiser": "Tindie with PCBWay",
+   "category": "competition",
+   "payout": "$2,500 prize pool, 17 prizes (grand prize $600) plus forty $50 PCBWay coupons",
+   "deadline": "2027-01-31",
+   "deadline_note": "Entry deadline Jan 31, 2027 (PT)",
+   "eligibility": "Makers and AI enthusiasts worldwide; individuals or teams. Use hardware from any brand; submit a project report.",
+   "who": [
+    "developer",
+    "creator"
+   ],
+   "format": "online",
+   "url": "https://www.tindie.com/campaigns/ai-hardware-2026/",
+   "source": "Tindie",
+   "fee": "No entry fee stated on the page",
+   "tags": [
+    "hardware",
+    "edge AI"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "emotion-in-motion",
+   "title": "Emotion in Motion (Arduino and Renesas)",
+   "organiser": "Arduino and Renesas on Hackster",
+   "category": "competition",
+   "payout": "Total prize pool of $14,000+ (top prize listed as $5,000 value); 500 free Arduino UNO R4 WiFi boards given away",
+   "deadline": "2027-06-27",
+   "deadline_note": "Ends Jun 27, 2027, 11:59pm PDT",
+   "eligibility": "Build on the Arduino UNO R4 WiFi (Renesas RA4M1): robots that read or show emotion, may use LLMs/VLMs; includes a student category (school email needed). Check rules for age and countries.",
+   "who": [
+    "developer",
+    "student",
+    "creator"
+   ],
+   "format": "online",
+   "url": "https://www.hackster.io/contests/emotion-in-motion",
+   "source": "Hackster",
+   "opened": "2026-11-06",
+   "fee": "Free to enter (dev board required)",
+   "tags": [
+    "robotics",
+    "LLM",
+    "hardware"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "sustain-the-system-nordic",
+   "title": "Sustain the System (Nordic Semiconductor)",
+   "organiser": "Nordic Semiconductor on Hackster",
+   "category": "competition",
+   "payout": "Total prize pool of $8,000 (top award listed as $3,000 value; five more at $1,000 value)",
+   "deadline": "2027-04-25",
+   "deadline_note": "Ends Apr 25, 2027, 11:59pm PDT",
+   "eligibility": "Build a predictive-maintenance system on the nRF54LM20 DK with on-device machine learning. Check rules for age and countries.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://www.hackster.io/contests/sustain-the-system",
+   "source": "Hackster",
+   "opened": "2026-09-15",
+   "fee": "Free to enter (dev kit required)",
+   "tags": [
+    "edge AI",
+    "TinyML",
+    "hardware"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "microsoft-copilot-bounty",
+   "title": "Microsoft Copilot Bounty",
+   "organiser": "Microsoft Security Response Center",
+   "category": "bounty",
+   "payout": "$250 up to $20,000 per vulnerability (higher at Microsoft's discretion)",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Ongoing",
+   "eligibility": "Security researchers reporting vulnerabilities in Microsoft Copilot and Microsoft 365 Copilot under the MSRC rules.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://www.microsoft.com/en-us/msrc/bounty-ai",
+   "source": "Microsoft MSRC",
+   "fee": "No fee (bug bounty)",
+   "tags": [
+    "security",
+    "bug bounty"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "grayswan-adversarial-finetuning",
+   "title": "Gray Swan Arena: Adversarial Fine-Tuning challenge",
+   "organiser": "Gray Swan AI",
+   "category": "bounty",
+   "payout": "$100,000 prize pool, split across the standings when the wave closes",
+   "cash_usd": 100000,
+   "deadline": "2026-12-23",
+   "deadline_note": "About 8 days left when checked on Dec 14, 2026 (the page shows a countdown, not a date)",
+   "eligibility": "AI red-teaming: no experience needed. The page says every challenge is free to enter.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://app.grayswan.ai/arena",
+   "source": "Gray Swan",
+   "fee": "Free to enter (the page says so)",
+   "tags": [
+    "red teaming",
+    "jailbreaks"
+   ],
+   "city": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 429
+  },
+  {
+   "id": "openai-bio-bug-bounty",
+   "title": "OpenAI Bio Bug Bounty",
+   "organiser": "OpenAI",
+   "category": "bounty",
+   "payout": "$50,000 for a universal jailbreak (smaller awards possible)",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling application",
+   "eligibility": "Accepted applicants need a ChatGPT account and sign an NDA; apply with name, affiliation and experience.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://openai.com/index/bio-bug-bounty/",
+   "source": "OpenAI",
+   "fee": "No fee (apply to join)",
+   "tags": [
+    "safety",
+    "jailbreaks"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "0din-genai-bug-bounty",
+   "title": "0DIN GenAI Bug Bounty",
+   "organiser": "0DIN by Mozilla",
+   "category": "bounty",
+   "payout": "$500 to $15,000 per valid report (Low up to $500 · Medium $2,500 · High $5,000 · Severe $15,000)",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Ongoing",
+   "eligibility": "Researchers who find prompt-injection and jailbreak attacks on live AI models; terms last updated 2 Oct 2026.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://0din.ai/policy",
+   "source": "0DIN",
+   "fee": "No fee (bug bounty)",
+   "tags": [
+    "security",
+    "jailbreaks"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "vesuvius-challenge",
+   "title": "Vesuvius Challenge: read the Herculaneum scrolls with AI",
+   "organiser": "Vesuvius Challenge",
+   "category": "bounty",
+   "payout": "$2M competition with prizes every month; $1,000,000 Grand Prize",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Ongoing; check the page for the current prize list",
+   "eligibility": "Open to anyone; ML and computer-vision work on scroll scans.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://scrollprize.org/",
+   "source": "Vesuvius Challenge",
+   "fee": "No fee stated on the page",
+   "tags": [
+    "ML competition",
+    "computer vision"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "zindi-amd-physical-ai-safety",
+   "title": "AMD Global Physical AI Behavioral Safety Challenge",
+   "organiser": "Zindi",
+   "category": "bounty",
+   "payout": "Win $10,000 USD (1st $5,000 · 2nd $3,000 · 3rd $2,000)",
+   "cash_usd": 10000,
+   "deadline": "2027-02-14",
+   "deadline_note": "Phase One closes Feb 14, 2027; top 40 teams go to Phase Two (to Mar 14)",
+   "eligibility": "Individuals or teams of up to 4. Zindi notes specific eligibility and access requirements; read Prizes and Eligibility.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge",
+   "source": "Zindi",
+   "opened": "2026-11-09",
+   "fee": "Free to enter (free Zindi account)",
+   "tags": [
+    "ML competition",
+    "data science"
+   ],
+   "city": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "zindi-telcoretrieve-itu",
+   "title": "TelcoRetrieve Challenge: Unlocking Telco Knowledge (ITU)",
+   "organiser": "Zindi",
+   "category": "bounty",
+   "payout": "Win €25,000 (1st €8,000 · 2nd €5,000 · 3rd €3,500, plus MWC Barcelona pass and travel for top finishers)",
+   "cash_usd": null,
+   "deadline": "2027-01-13",
+   "deadline_note": "Enrolments close Jan 6, 2027; submissions close Jan 13, 2027",
+   "eligibility": "Individuals or teams of up to 3. Need at least 80% accuracy to be eligible for the final top 10. Check Zindi's eligibility notes.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "source": "Zindi",
+   "opened": "2026-11-13",
+   "fee": "Free to enter (free Zindi account)",
+   "tags": [
+    "ML competition",
+    "data science"
+   ],
+   "city": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "zindi-ai-agents-ran-itu",
+   "title": "AI Agents for RAN Challenge (ITU)",
+   "organiser": "Zindi",
+   "category": "bounty",
+   "payout": "Win €30,000 (1st €10,000 · 2nd €5,000 · 3rd €2,500, each plus up to €3,300 MWC Barcelona travel grant)",
+   "cash_usd": null,
+   "deadline": "2027-02-05",
+   "deadline_note": "Closes Feb 5, 2027",
+   "eligibility": "Individuals or teams of up to 4. Build agents for radio network engineering tasks on the Giulia simulator; Qwen3.6-35B-A3B is the required base model.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
+   "source": "Zindi",
+   "opened": null,
+   "fee": "Free to enter (free Zindi account)",
+   "tags": [
+    "ML competition",
+    "data science"
+   ],
+   "city": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "nlnet-open-source-grants-jan-2027",
+   "title": "NLnet open source grants (January 2027 call)",
+   "organiser": "NLnet Foundation",
+   "category": "grant",
+   "payout": "€5,000 to €50,000 for a first grant",
+   "deadline": "2027-01-03",
+   "deadline_note": "Next deadline Jan 3, 2027, 12:00 CET (noon)",
+   "eligibility": "Open source software, hardware and standards. EU-supported funds need a strong European dimension (mostly Horizon Europe-eligible countries).",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://nlnet.nl/propose/",
+   "source": "NLnet",
+   "fee": "No fee to apply",
+   "tags": [
+    "open source"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "foss-united-grants-india",
+   "title": "FOSS United grants (projects, events, fellowships)",
+   "organiser": "FOSS United Foundation",
+   "category": "grant",
+   "payout": "Recent grants from ₹50,000 (events) up to ₹8,00,000 (a project); over ₹3 crore disbursed so far",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling; apply by form or email",
+   "eligibility": "FOSS creators, maintainers, projects and events in India.",
+   "who": [
+    "developer",
+    "creator"
+   ],
+   "format": "online",
+   "url": "https://fossunited.org/grants",
+   "source": "FOSS United",
+   "fee": "No fee to apply",
+   "tags": [
+    "open source",
+    "India"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "neon-open-source-program",
+   "title": "Neon Open Source Program",
+   "organiser": "Neon",
+   "category": "grant",
+   "payout": "At least $200,000 a year in cash sponsorships split among projects, paid monthly via GitHub Sponsors (optional extra Neon credits)",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open application",
+   "eligibility": "Maintainers of public repos under an OSI-approved licence who can be paid through GitHub Sponsors; see the eligibility checklist on the page. Projects do not have to use Neon.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://neon.com/programs/open-source",
+   "source": "Neon",
+   "fee": "No fee to apply",
+   "tags": [
+    "open source"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "transformative-ai-fund",
+   "title": "Transformative AI Fund (EA Funds)",
+   "organiser": "EA Funds",
+   "category": "grant",
+   "payout": "Typically $10,000 to $150,000; rarely above $300,000",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open application; decisions can take 3 months or more",
+   "eligibility": "Individuals and organisations anywhere working to reduce catastrophic risks from advanced AI. Replaces the closed Long-Term Future Fund.",
+   "who": [
+    "developer",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://av20jp3z.paperform.co/?fund=Transformative%20AI%20Fund",
+   "source": "EA Funds",
+   "fee": "No fee to apply",
+   "tags": [
+    "AI safety"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "bluedot-rapid-grants",
+   "title": "BlueDot Rapid Grants (AI safety and biosecurity)",
+   "organiser": "BlueDot Impact",
+   "category": "grant",
+   "payout": "Up to $20,000",
+   "cash_usd": 20000,
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open application; average decision in 5 days",
+   "eligibility": "Anyone with a worthwhile direction in AI safety or biosecurity and evidence they can make progress. Wildcards welcome.",
+   "who": [
+    "developer",
+    "student",
+    "creator"
+   ],
+   "format": "online",
+   "url": "https://bluedot.org/grants/rapid",
+   "source": "BlueDot Impact",
+   "fee": "No fee to apply",
+   "tags": [
+    "AI safety"
+   ],
+   "city": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "bluedot-career-transition-grants",
+   "title": "BlueDot Career Transition Grants",
+   "organiser": "BlueDot Impact",
+   "category": "grant",
+   "payout": "Up to $200k (grants generally start at $20k)",
+   "cash_usd": 200000,
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open application",
+   "eligibility": "People ready to spend a defined period working full-time to move into AI safety or biosecurity work.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://bluedot.org/grants/career-transition",
+   "source": "BlueDot Impact",
+   "fee": "No fee to apply",
+   "tags": [
+    "AI safety",
+    "career"
+   ],
+   "city": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "sentient-open-source-agi-grants",
+   "title": "Sentient Open Source AGI Grant Programme",
+   "organiser": "Sentient Foundation",
+   "category": "grant",
+   "payout": "Grant sizes not stated ($42M committed to the programme)",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling, no cohorts or deadlines",
+   "eligibility": "Developers and teams building open AI; applications reviewed on a rolling basis by a technical panel.",
+   "who": [
+    "developer",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://sentient.foundation/grants",
+   "source": "Sentient Foundation",
+   "fee": "No fee to apply",
+   "tags": [
+    "open source",
+    "open models"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "anthropic-fellows-ml-systems-rl",
+   "title": "Anthropic Fellows Program: ML Systems & Reinforcement Learning",
+   "organiser": "Anthropic",
+   "category": "fellowship",
+   "payout": "Weekly stipend of 4,615 USD / 3,440 GBP / 6,470 CAD / 4,110 EUR + benefits; about $15k a month for compute; 4 months full-time",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications for the cohort starting January 2027",
+   "eligibility": "Python-fluent researchers or engineers; the roles list work rights in the US, UK or Canada. Outputs are public (for example a paper).",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "hybrid",
+   "city": "London / Ontario / remote-friendly",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
+   "source": "Anthropic",
+   "fee": "No fee to apply",
+   "tags": [
+    "AI safety",
+    "research"
+   ],
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "anthropic-fellows-econ-policy",
+   "title": "Anthropic Fellows Program: The Anthropic Institute (Economics & Policy)",
+   "organiser": "Anthropic",
+   "category": "fellowship",
+   "payout": "Weekly stipend of 4,615 USD / 3,440 GBP / 6,470 CAD / 4,110 EUR + benefits; about $15k a month for compute; 4 months full-time",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications for the cohort starting January 2027",
+   "eligibility": "Python-fluent researchers or engineers; the roles list work rights in the US, UK or Canada. Outputs are public (for example a paper).",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "hybrid",
+   "city": "London / Ontario / remote-friendly",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
+   "source": "Anthropic",
+   "fee": "No fee to apply",
+   "tags": [
+    "AI safety",
+    "research"
+   ],
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "openai-foundation-fellowship",
+   "title": "OpenAI Foundation Fellowship (first cohort)",
+   "organiser": "OpenAI Foundation",
+   "category": "fellowship",
+   "payout": "Paid two-year full-time role at a host nonprofit; salary and benefits set by the host; OpenAI mentor and API credits",
+   "deadline": "2027-01-06",
+   "deadline_note": "Applications Dec 3, 2026 to Jan 6, 2027, 11:59pm PST",
+   "eligibility": "Engineers with applied AI skills (LLM engineering, data and systems integration, evaluation, deployment) who want to build with nonprofits.",
+   "who": [
+    "developer"
+   ],
+   "format": "hybrid",
+   "url": "https://fellowship.sites.openaifoundation.org/apply",
+   "source": "OpenAI Foundation",
+   "opened": "2026-12-03",
+   "fee": "No fee to apply",
+   "tags": [
+    "nonprofit",
+    "applied AI"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "sequoia-open-source-fellowship",
+   "title": "Sequoia Open Source Fellowship",
+   "organiser": "Sequoia Capital",
+   "category": "fellowship",
+   "payout": "Covers reasonable living expenses for 6 to 12 months; no equity",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling; about 2 to 3 fellows a year",
+   "eligibility": "Open source creators whose projects have real adoption; location-agnostic.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://sequoiacap.com/oss",
+   "source": "Sequoia Capital",
+   "fee": "No fee to apply",
+   "tags": [
+    "open source"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "yc-spring-2027",
+   "title": "Y Combinator, Spring 2027 batch",
+   "organiser": "Y Combinator",
+   "category": "fellowship",
+   "payout": "Investment on acceptance (an investment, not a grant; terms on the page) plus $12M+ in partner credits and deals",
+   "deadline": "2027-02-15",
+   "deadline_note": "Feb 15, 2027, 8pm PT (decision by Mar 5 if you apply on time); batch runs Mar to Jun in San Francisco",
+   "eligibility": "Startup founders anywhere; the batch is in person in San Francisco.",
+   "who": [
+    "founder"
+   ],
+   "format": "in-person",
+   "city": "San Francisco",
+   "url": "https://www.ycombinator.com/apply",
+   "source": "Y Combinator",
+   "fee": "No fee stated on the page",
+   "tags": [
+    "accelerator",
+    "startup"
+   ],
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "changemakers-responsible-tech-ai-2027",
+   "title": "Changemakers for Responsible Tech & AI 2027",
+   "organiser": "ChangemakerXchange (supported by SAP)",
+   "category": "fellowship",
+   "payout": "€1,200 capacity-building stipend per participant, plus community and tailored support",
+   "deadline": "2027-01-06",
+   "deadline_note": "Jan 6, 2027, 11:59pm UTC+1",
+   "eligibility": "Emerging changemakers building fairer, more inclusive digital initiatives, living in one of four regions (Asia Pacific, Europe, MENA, US & Canada); up to 15 per cohort. Run in English.",
+   "who": [
+    "founder",
+    "creator"
+   ],
+   "format": "online",
+   "url": "https://cxcforms.typeform.com/to/YAdTwV5v",
+   "source": "ChangemakerXchange",
+   "fee": "No fee to apply",
+   "tags": [
+    "responsible AI",
+    "impact"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "heygen-insiders",
+   "title": "HeyGen Insiders",
+   "organiser": "HeyGen",
+   "category": "creator",
+   "payout": "Paid per 1,000 views once a post hits 20K views in 7 days; payout adjusted on engagement",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Creators of short-form video; post a HeyGen video around a HeyGen tentpole moment.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://www.heygen.com/geniverse/heygen-insiders",
+   "source": "HeyGen",
+   "fee": "No cost to apply",
+   "tags": [
+    "paid content",
+    "video"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "heygen-affiliate",
+   "title": "HeyGen Affiliate Creator Program",
+   "organiser": "HeyGen",
+   "category": "creator",
+   "payout": "Up to 30% recurring commission for 6 months on each subscription you drive",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Send a short application; once approved you get an affiliate link. Referrals count if they subscribe within 30 days.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://www.heygen.com/geniverse/affiliate-program",
+   "source": "HeyGen",
+   "fee": "No cost to apply",
+   "tags": [
+    "affiliate",
+    "video"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "lovable-affiliate",
+   "title": "Lovable Affiliate Partners",
+   "organiser": "Lovable",
+   "category": "creator",
+   "payout": "Up to $450 for each first-time subscriber you refer, paid monthly through Impact",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Creators, builders and teams with an engaged audience; short eligibility check, reviewed by Lovable.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://lovable.dev/affiliates",
+   "source": "Lovable",
+   "fee": "No cost to apply",
+   "tags": [
+    "affiliate",
+    "vibe coding"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "elevenlabs-affiliate",
+   "title": "ElevenLabs Affiliate Program",
+   "organiser": "ElevenLabs",
+   "category": "creator",
+   "payout": "Up to 22% commission on payments for the first 12 months of every new paid subscriber",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Creators, publishers, bloggers and influencers who recommend ElevenLabs.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://elevenlabs.io/affiliates",
+   "source": "ElevenLabs",
+   "fee": "No cost to apply",
+   "tags": [
+    "affiliate",
+    "voice AI"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "n8n-ambassador",
+   "title": "n8n Ambassador Program",
+   "organiser": "n8n",
+   "category": "creator",
+   "payout": "Community programme: host at least 3 local meetups a year (perks not listed on the page)",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Passionate n8n community members who run meetups and workshops; no event-organiser experience needed.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://n8n.notion.site/become-an-ambassador",
+   "source": "n8n",
+   "fee": "No cost to apply",
+   "tags": [
+    "ambassador",
+    "automation"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "runway-creative-partners",
+   "title": "Runway Creative Partners Program",
+   "organiser": "Runway",
+   "category": "creator",
+   "payout": "Complimentary Max plan, collaboration opportunities and dedicated program events",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Artists and creatives exploring new storytelling with AI video, curated by the Runway team.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://runwayml.com/creative-partners-program",
+   "source": "Runway",
+   "fee": "No fee stated on the page",
+   "tags": [
+    "ambassador",
+    "AI video"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "replit-ambassadors",
+   "title": "Replit Ambassadors",
+   "organiser": "Replit",
+   "category": "creator",
+   "payout": "Replit credits and swag; the page says it is not a paid influencer programme",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Community leaders for Replit; one-year membership; applications reviewed on a rolling basis.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://replit.com/community/ambassadors",
+   "source": "Replit",
+   "fee": "No cost to apply",
+   "tags": [
+    "ambassador",
+    "vibe coding"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 403
+  },
+  {
+   "id": "replit-and-co-creators",
+   "title": "Replit & Co. Creator Program",
+   "organiser": "Replit",
+   "category": "creator",
+   "payout": "Free to join with conference tickets and perks; paid collaborations are offered to some members under separate contracts",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Creators whose audiences come for ideas about business, technology and working better; no need to own a business.",
+   "who": [
+    "creator"
+   ],
+   "format": "online",
+   "url": "https://replit.com/creators",
+   "source": "Replit",
+   "fee": "No cost to apply",
+   "tags": [
+    "creator program",
+    "vibe coding"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "prolific-participants",
+   "title": "Prolific paid studies (including AI research)",
+   "organiser": "Prolific",
+   "category": "research",
+   "payout": "Minimum $8 or £6 an hour; each study shows its pay up front; expert studies pay more",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open sign-up; studies come and go",
+   "eligibility": "Join as a participant; verified specialists (for example programmers) may get higher-paying expert studies. Paid by PayPal.",
+   "who": [
+    "developer",
+    "creator",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://www.prolific.com/participants",
+   "source": "Prolific",
+   "fee": "No fee stated; you are the one paid",
+   "tags": [
+    "paid study",
+    "AI research"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "respondent-participants",
+   "title": "Respondent paid research studies",
+   "organiser": "Respondent",
+   "category": "research",
+   "payout": "Most sessions pay $50 to $250; senior B2B roles regularly $400+",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open sign-up; studies come and go",
+   "eligibility": "Apply to individual studies; the researcher picks participants. Paid through Tremendous after the session.",
+   "who": [
+    "developer",
+    "creator",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://www.respondent.io/participants",
+   "source": "Respondent",
+   "fee": "No fee stated; you are the one paid",
+   "tags": [
+    "paid interview",
+    "B2B"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "usertesting-contributor",
+   "title": "UserTesting: get paid to test",
+   "organiser": "UserTesting",
+   "category": "research",
+   "payout": "Pay per test is shown before you start (varies by test type and duration); paid through PayPal",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open sign-up; studies come and go",
+   "eligibility": "Apply to become a participant; your dashboard shows the amount for each test.",
+   "who": [
+    "developer",
+    "creator",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://www.usertesting.com/get-paid-to-test",
+   "source": "UserTesting",
+   "fee": "No fee stated; you are the one paid",
+   "tags": [
+    "user testing",
+    "paid beta"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "user-interviews-participant",
+   "title": "User Interviews: earn money in research studies",
+   "organiser": "User Interviews",
+   "category": "research",
+   "payout": "Participants have earned $60 million; incentive shown per study",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open sign-up; studies come and go",
+   "eligibility": "Create a profile and apply to studies that match you.",
+   "who": [
+    "developer",
+    "creator",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://www.userinterviews.com/participants",
+   "source": "User Interviews",
+   "fee": "No fee stated; you are the one paid",
+   "tags": [
+    "paid interview"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 403
+  },
+  {
+   "id": "utest-paid-testing",
+   "title": "uTest: paid product testing",
+   "organiser": "Applause (uTest)",
+   "category": "research",
+   "payout": "Paid testing of new products and features; pay depends on the project",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open sign-up; studies come and go",
+   "eligibility": "Join the uTest community and test apps, sites and devices.",
+   "who": [
+    "developer",
+    "creator",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://www.utest.com/",
+   "source": "Applause (uTest)",
+   "fee": "No fee stated; you are the one paid",
+   "tags": [
+    "paid beta",
+    "QA testing"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
   }
  ]
 }

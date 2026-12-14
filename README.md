@@ -73,7 +73,7 @@ Edit `data/opportunities.json`. Each entry looks like this:
 - `payout` is copied **exactly** as the official page states it.
 - `cash_usd` is the number added to the headline total. Use `null` unless the page states a US-dollar cash amount (see the rule above).
 - `deadline` uses `YYYY-MM-DD`. Use `null` with `"rolling": true` for programmes that are always open.
-- "New this week" uses `opened` (when the opportunity opened) if it's known, and otherwise `added`.
+- "New this week" uses `opened` (the organiser's own opening date) only. If `opened` is empty the entry is never flagged new. `added` is when it was put on this board and is not used for the flag.
 
 People can also suggest entries through **Issues → New issue → Submit an opportunity**. That form is in `.github/ISSUE_TEMPLATE/`.
 
