@@ -1,0 +1,1818 @@
+{
+ "updated": "2026-12-14",
+ "meta": {
+  "total_rule": "USD cash only. Prize pools counted in full; grants counted at one top award; excludes non-USD amounts, credits, hardware, stipends/salaries, investments, bug bounties and paid studies."
+ },
+ "opportunities": [
+  {
+   "id": "qnx-global-hackathon",
+   "title": "QNX Global Hackathon",
+   "organiser": "QNX (BlackBerry)",
+   "category": "hackathon",
+   "payout": "$50,000 in cash",
+   "cash_usd": 50000,
+   "deadline": "2026-12-15",
+   "deadline_note": "Dec 15, 2026, 2:00pm EST",
+   "eligibility": "Above the age of majority in your country; specific countries excluded.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://qnx.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-02",
+   "tags": [
+    "IoT",
+    "AI"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "hetic-ai-agents-founders",
+   "title": "AI Agents for Founders Challenge (HETIC 2026)",
+   "organiser": "HETIC",
+   "category": "hackathon",
+   "payout": "€1,000 in cash",
+   "cash_usd": null,
+   "deadline": "2026-12-18",
+   "deadline_note": "Dec 18, 2026, 11:00pm CET",
+   "eligibility": "College students only, teams of 2 to 4, age of majority; companies excluded.",
+   "who": [
+    "student",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-04",
+   "tags": [
+    "agents",
+    "no-code"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "hackstead-winterfest",
+   "title": "Hackstead: Winterfest",
+   "organiser": "Hackstead",
+   "category": "hackathon",
+   "payout": "$2,930 in cash",
+   "cash_usd": 2930,
+   "deadline": "2026-12-20",
+   "deadline_note": "Dec 20, 2026, 4:00pm CST",
+   "eligibility": "Ages 13 to 18, students only, team required.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://hackstead.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-06",
+   "tags": [
+    "beginner"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "arbiter-hacks-v1",
+   "title": "Arbiter Hacks V1",
+   "organiser": "Arbiter",
+   "category": "hackathon",
+   "payout": "$7,800 in cash",
+   "cash_usd": 7800,
+   "deadline": "2026-12-20",
+   "deadline_note": "Dec 20, 2026, 9:00pm PST",
+   "eligibility": "Students only, ages 13+; companies excluded.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://arbiter-hacks-v1.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-10-20",
+   "tags": [
+    "beginner"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "codegeist-2026",
+   "title": "Codegeist 2026: Build with context. Ship with confidence.",
+   "organiser": "Atlassian",
+   "category": "hackathon",
+   "payout": "$120,000 in cash",
+   "cash_usd": 120000,
+   "deadline": "2026-12-22",
+   "deadline_note": "Dec 22, 2026, 12:00pm PST",
+   "eligibility": "Above the age of majority in your country; specific countries excluded. Build a Forge app (Jira, Confluence, Bitbucket, Rovo).",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://codegeist2026.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-10-27",
+   "tags": [
+    "agents",
+    "enterprise"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "slay-hacks",
+   "title": "SLAY HACKS",
+   "organiser": "cite & slayy",
+   "category": "hackathon",
+   "payout": "$4,500 in cash",
+   "cash_usd": 4500,
+   "deadline": "2026-12-25",
+   "deadline_note": "Dec 25, 2026, 5:00pm EST",
+   "eligibility": "Students only, age of majority; companies excluded.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://slayy-hacks.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-07",
+   "tags": [
+    "beginner"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "genhacks",
+   "title": "GenHacks",
+   "organiser": "Shail & Sharaf",
+   "category": "hackathon",
+   "payout": "CAD 1,050 in cash",
+   "cash_usd": null,
+   "deadline": "2026-12-26",
+   "deadline_note": "Dec 26, 2026, 5:00pm EST",
+   "eligibility": "Students only, ages 13+; companies excluded.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://genhacks-open.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-01",
+   "tags": [
+    "beginner"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "constructed-2026",
+   "title": "ConstructEd 2026",
+   "organiser": "LeapOn",
+   "category": "hackathon",
+   "payout": "$500 in cash",
+   "cash_usd": 500,
+   "deadline": "2026-12-28",
+   "deadline_note": "Dec 28, 2026, 11:45pm CST",
+   "eligibility": "Students only, ages 13+.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://constructed-2026.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-08",
+   "tags": [
+    "education"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "zyrelyx-global-ai",
+   "title": "Zyrelyx Global AI Hackathon",
+   "organiser": "Zyrelyx",
+   "category": "hackathon",
+   "payout": "$15,000 in cash",
+   "cash_usd": 15000,
+   "deadline": "2026-12-31",
+   "deadline_note": "Dec 31, 2026, 8:45pm IST",
+   "eligibility": "Students only, age of majority; companies excluded.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-01",
+   "tags": [
+    "AI"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "hackthefashion-26",
+   "title": "HackTheFashion Global'26",
+   "organiser": "AI SKILLS LAB KIET",
+   "category": "hackathon",
+   "payout": "$5,000 in cash",
+   "cash_usd": 5000,
+   "deadline": "2027-01-01",
+   "deadline_note": "Jan 1, 2027, 3:30am IST",
+   "eligibility": "Students only, age of majority; companies excluded.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://hackthefashion-global-26.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-08",
+   "tags": [
+    "AR/VR",
+    "AI"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "csai-research-winter-26",
+   "title": "CSAI Research | Winter 26",
+   "organiser": "Cal Poly San Luis Obispo",
+   "category": "hackathon",
+   "payout": "$1,000 in cash",
+   "cash_usd": 1000,
+   "deadline": "2026-12-31",
+   "deadline_note": "Dec 31, 2026, 5:00pm PST",
+   "eligibility": "Students only, ages 18+, US only.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://csai-research-winter-26.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-08",
+   "tags": [
+    "research"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "cognizant-open-agentic-web",
+   "title": "Open Agentic Web Challenge",
+   "organiser": "Cognizant",
+   "category": "hackathon",
+   "payout": "$10,000 in cash",
+   "cash_usd": 10000,
+   "deadline": "2027-01-11",
+   "deadline_note": "Jan 11, 2027, 8:00am PST",
+   "eligibility": "Above the age of majority; all countries except standard exceptions.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://cognizant-agenticweb.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-11",
+   "tags": [
+    "agents"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "cloud9-jetbrains-2026",
+   "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+   "organiser": "Cloud9 with JetBrains",
+   "category": "hackathon",
+   "payout": "$25,000 in cash",
+   "cash_usd": 25000,
+   "deadline": "2027-01-12",
+   "deadline_note": "Jan 12, 2027, 11:00am PST",
+   "eligibility": "Above the age of majority; all countries except standard exceptions.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://cloud9.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-17",
+   "tags": [
+    "gaming",
+    "AI"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "twilio-voice-ai",
+   "title": "Twilio Voice AI Hackathon",
+   "organiser": "Twilio",
+   "category": "hackathon",
+   "payout": "$30,000 in cash",
+   "cash_usd": 30000,
+   "deadline": "2027-01-25",
+   "deadline_note": "Jan 25, 2027, 5:00pm PST",
+   "eligibility": "Above the age of majority; all countries except standard exceptions.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://twilio.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-01",
+   "tags": [
+    "voice",
+    "agents"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "hackrise-26",
+   "title": "HACKRISE'26",
+   "organiser": "Mulearn MBCCET",
+   "category": "hackathon",
+   "payout": "₹1,000 in cash",
+   "cash_usd": null,
+   "deadline": "2027-01-31",
+   "deadline_note": "Jan 31, 2027, 5:00pm IST",
+   "eligibility": "College students only, teams of 2 to 3; companies excluded.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://hackrise-26.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-29",
+   "tags": [
+    "AI"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "pico-space-program",
+   "title": "Build with AI - PICO Space Program",
+   "organiser": "XR Bootcamp with PICO",
+   "category": "hackathon",
+   "payout": "$51,000 in cash",
+   "cash_usd": 51000,
+   "deadline": "2027-02-01",
+   "deadline_note": "Feb 1, 2027, 12:00pm PST",
+   "eligibility": "Ages 18+; all countries except standard exceptions (check rules for country list).",
+   "who": [
+    "developer",
+    "creator"
+   ],
+   "format": "online",
+   "url": "https://pico-space-program.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-18",
+   "tags": [
+    "AR/VR",
+    "AI"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "ryze-hacks-2026",
+   "title": "Ryze Hacks 2026",
+   "organiser": "ryze",
+   "category": "hackathon",
+   "payout": "$3,260 in cash",
+   "cash_usd": 3260,
+   "deadline": "2026-12-17",
+   "deadline_note": "Dec 17, 2026, 11:45pm PST",
+   "eligibility": "Ages 13 to 22, students only.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://ryzehacks.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-10",
+   "tags": [
+    "beginner"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "silicon-valley-buildathon",
+   "title": "Silicon Valley Buildathon",
+   "organiser": "Silicon Hacks Team",
+   "category": "hackathon",
+   "payout": "$500 in cash",
+   "cash_usd": 500,
+   "deadline": "2026-12-15",
+   "deadline_note": "Dec 15, 2026, 11:45pm EST",
+   "eligibility": "Students only, age of majority.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://silicon-valley-buildathon.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-08",
+   "tags": [
+    "no-code"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "teens-in-ai-2027",
+   "title": "Teens in AI Global Challenge 2027",
+   "organiser": "Teens in AI",
+   "category": "hackathon",
+   "payout": "10 non-cash prizes",
+   "cash_usd": null,
+   "deadline": "2027-02-15",
+   "deadline_note": "Feb 15, 2027, 11:45pm PKT",
+   "eligibility": "Students only, ages 13+.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://teens-in-ai.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-15",
+   "tags": [
+    "AI",
+    "beginner"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "ml-empowerment-4",
+   "title": "ML Empowerment Build Challenge 4.0",
+   "organiser": "ML Empowerment Foundation",
+   "category": "hackathon",
+   "payout": "3 non-cash prizes (title advertises \"250K in prizes\"; Devpost lists no cash)",
+   "cash_usd": null,
+   "deadline": "2026-12-15",
+   "deadline_note": "Dec 15, 2026, 11:45pm PST",
+   "eligibility": "Students only, age of majority.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://ml-build-challenge-4.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-11-01",
+   "tags": [
+    "ML"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "agentra-2k26",
+   "title": "AGENTRA 2K26",
+   "organiser": "Innovation Hacks",
+   "category": "hackathon",
+   "payout": "3 non-cash prizes",
+   "cash_usd": null,
+   "deadline": "2027-02-12",
+   "deadline_note": "Feb 12, 2027, 11:00pm IST",
+   "eligibility": "Students only, age of majority.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://agentra-2k26.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-04",
+   "tags": [
+    "agents"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "frontier-26",
+   "title": "FRONTIER//26",
+   "organiser": "LoveHack",
+   "category": "hackathon",
+   "payout": "7 non-cash prizes",
+   "cash_usd": null,
+   "deadline": "2026-12-24",
+   "deadline_note": "Dec 24, 2026, 11:45pm EST",
+   "eligibility": "Students only, ages 13+.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://frontier26.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-04",
+   "tags": [
+    "no-code",
+    "AI"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "neuroai-hackathon",
+   "title": "NeuroAI Hackathon",
+   "organiser": "NeuroAI Initiative",
+   "category": "hackathon",
+   "payout": "$50 in cash",
+   "cash_usd": 50,
+   "deadline": "2026-12-27",
+   "deadline_note": "Dec 27, 2026, 11:45pm EST",
+   "eligibility": "High school students only, ages 13 to 18.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://neuroai-hackathon.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-13",
+   "tags": [
+    "ML"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "ai-in-finance",
+   "title": "AI in Finance: Investing & Financial Decisions",
+   "organiser": "Open Health AI Collective",
+   "category": "hackathon",
+   "payout": "6 non-cash prizes",
+   "cash_usd": null,
+   "deadline": "2027-01-10",
+   "deadline_note": "Jan 10, 2027, 11:45pm EST",
+   "eligibility": "Students only, ages 14+.",
+   "who": [
+    "student"
+   ],
+   "format": "online",
+   "url": "https://ai-in-finance-investing.devpost.com/",
+   "source": "Devpost",
+   "opened": "2026-12-10",
+   "tags": [
+    "fintech"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "developerweek-2027",
+   "title": "DeveloperWeek 2027 Hackathon",
+   "organiser": "DevNetwork",
+   "category": "hackathon",
+   "payout": "$11,000 in cash (plus a prize package listed at $12,500 value for the overall winner)",
+   "cash_usd": 11000,
+   "deadline": "2027-02-11",
+   "deadline_note": "Submissions Jan 25 to Feb 11, 2027",
+   "eligibility": "Age of majority; all countries except standard exceptions. Register on Devpost.",
+   "who": [
+    "developer"
+   ],
+   "format": "hybrid",
+   "city": "Santa Clara",
+   "url": "https://developerweek-2027-hackathon.devpost.com/",
+   "source": "Devpost",
+   "tags": [
+    "devtools",
+    "AI challenges"
+   ],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "ai-codestorm-2026",
+   "title": "AI CodeStorm 2026",
+   "organiser": "Proton Solutions",
+   "category": "hackathon",
+   "payout": "First ₹10,000 · Second ₹8,000 · Third ₹6,000",
+   "cash_usd": null,
+   "deadline": "2027-01-31",
+   "deadline_note": "Jan 31, 2027 (IST)",
+   "eligibility": "Open to professionals, freshers, engineering, UG and PG students.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "city": null,
+   "url": "https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-1826401",
+   "source": "Unstop",
+   "tags": [],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "interloop-ai-hackathon",
+   "title": "Interloop AI Hackathon",
+   "organiser": "Interloop Consulting",
+   "category": "hackathon",
+   "payout": "Grand Champion ₹50,000 · First Runner-Up ₹30,000 · Additional rewards ₹1,00,000",
+   "cash_usd": null,
+   "deadline": "2027-01-10",
+   "deadline_note": "Jan 10, 2027 (IST)",
+   "eligibility": "Engineering and undergraduate students.",
+   "who": [
+    "student"
+   ],
+   "format": "in-person",
+   "city": "Gurgaon",
+   "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+   "source": "Unstop",
+   "tags": [],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "cosmicraft-ai-agent-2026",
+   "title": "AI Agent Hackathon 2026",
+   "organiser": "Cosmicraft Labs",
+   "category": "hackathon",
+   "payout": "Winner ₹25,000 · Runner Up ₹15,000 · Best UI/UX ₹10,000",
+   "cash_usd": null,
+   "deadline": "2026-12-27",
+   "deadline_note": "Dec 27, 2026, 8:00pm IST",
+   "eligibility": "Open to all.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "city": null,
+   "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
+   "source": "Unstop",
+   "tags": [
+    "agents"
+   ],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "proton-ai-agent-dev",
+   "title": "AI Agent Development & Enhancement Hackathon",
+   "organiser": "Proton Solutions",
+   "category": "hackathon",
+   "payout": "First ₹10,000 · Second ₹8,000 · Third ₹6,000",
+   "cash_usd": null,
+   "deadline": "2026-12-19",
+   "deadline_note": "Dec 19, 2026 (IST)",
+   "eligibility": "Open to all.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "city": null,
+   "url": "https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674",
+   "source": "Unstop",
+   "tags": [
+    "agents"
+   ],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "genisys-mnit-jaipur",
+   "title": "Genisys - World's Largest Agentic AI Hackathon",
+   "organiser": "MNIT Jaipur",
+   "category": "hackathon",
+   "payout": "Ranks 1-6: ₹10,00,000",
+   "cash_usd": null,
+   "deadline": "2027-01-17",
+   "deadline_note": "Jan 17, 2027, 8:00am IST",
+   "eligibility": "Open to all.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "in-person",
+   "city": "Jaipur",
+   "url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+   "source": "Unstop",
+   "tags": [
+    "agents"
+   ],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "neural-nexus-elevate-3",
+   "title": "Neural Nexus AI/ML Hackathon | Elevate 3.0",
+   "organiser": "Vijaybhoomi University",
+   "category": "hackathon",
+   "payout": "1st ₹40,000 · 2nd ₹25,000 · 3rd ₹15,000",
+   "cash_usd": null,
+   "deadline": "2027-01-10",
+   "deadline_note": "Jan 10, 2027, 5:00pm IST",
+   "eligibility": "Students across disciplines, teams of 2 to 5; working professionals not eligible.",
+   "who": [
+    "student"
+   ],
+   "format": "in-person",
+   "city": "Karjat",
+   "url": "https://unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619",
+   "source": "Unstop",
+   "tags": [],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "cgcu-agentforge-2027",
+   "title": "CGCU AgentForge 2027",
+   "organiser": "CGC University Mohali",
+   "category": "hackathon",
+   "payout": "National: ₹1,00,000 first, ₹50,000 second · International: $5,000 first, $3,000 second",
+   "cash_usd": 8000,
+   "deadline": "2027-01-15",
+   "deadline_note": "Jan 15, 2027 (IST)",
+   "eligibility": "Engineering, UG, PG, management and other students.",
+   "who": [
+    "student"
+   ],
+   "format": "in-person",
+   "city": "Mohali",
+   "url": "https://unstop.com/hackathons/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-autonomous-systems-cgc-university-mohali-1847292",
+   "source": "Unstop",
+   "tags": [
+    "agents"
+   ],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "winter-data-science-hackathon",
+   "title": "Winter Data Science Hackathon",
+   "organiser": "Gradient Learnings",
+   "category": "hackathon",
+   "payout": "Winner ₹30,000 · 1st Runner-Up ₹15,000 · 2nd Runner-Up ₹5,000 (+ in-kind prizes worth ₹1,00,000)",
+   "cash_usd": null,
+   "deadline": "2027-01-03",
+   "deadline_note": "Jan 3, 2027, 11:59pm IST",
+   "eligibility": "Open to all.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "city": null,
+   "url": "https://unstop.com/hackathons/winter-data-science-hackathon-gradient-learnings-1839499",
+   "source": "Unstop",
+   "tags": [
+    "ML"
+   ],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "ofed-agent-engineering-2027",
+   "title": "OfEd Agent Engineering Hackathon 2027: Data, Evals & Optimisation",
+   "organiser": "Ofpeople Foundation",
+   "category": "hackathon",
+   "payout": "1st ₹10,000 · 2nd ₹6,000 · 3rd ₹4,000 · Best Indic-language agent ₹2,500 · Best social-impact agent ₹2,500",
+   "cash_usd": null,
+   "deadline": "2027-01-27",
+   "deadline_note": "Jan 27, 2027, 11:00pm IST",
+   "eligibility": "Students (engineering, UG, PG and others) and freshers.",
+   "who": [
+    "student",
+    "developer"
+   ],
+   "format": "online",
+   "city": null,
+   "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+   "source": "Unstop",
+   "tags": [
+    "agents",
+    "evals"
+   ],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "ai-quest-10-buildhub",
+   "title": "AI QUEST 10 | The Ultimate AI Challenge",
+   "organiser": "BuildHub",
+   "category": "competition",
+   "payout": "1st ₹7,000 · 2nd ₹4,000 · 3rd ₹3,000",
+   "cash_usd": null,
+   "deadline": "2026-12-20",
+   "deadline_note": "Dec 20, 2026, 12:00pm IST",
+   "eligibility": "Open to all; individual online quiz.",
+   "who": [
+    "student",
+    "developer"
+   ],
+   "format": "online",
+   "city": null,
+   "url": "https://unstop.com/quiz/ai-quest-10-the-ultimate-ai-challenge-by-buildhub-buildhub-1832010",
+   "source": "Unstop",
+   "tags": [
+    "quiz"
+   ],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "dark-factory-hackathon",
+   "title": "Dark Factory Hackathon",
+   "organiser": "Starfield Labs (formerly lablab.ai) with BAND",
+   "category": "hackathon",
+   "payout": "$3,500 prize pool (BAND $1,500 top 3 · Starfield $2,000 top 3)",
+   "cash_usd": 3500,
+   "deadline": "2026-12-21",
+   "deadline_note": "Dec 21, 2026, 18:00 GMT+1",
+   "eligibility": "Teams of 1-6, fully online, free to join. Any model, focus on open-weight.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+   "source": "Starfield Labs",
+   "opened": "2026-11-18",
+   "tags": [
+    "agents",
+    "open-weight"
+   ],
+   "city": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "ultimate-ai-game-hackathon",
+   "title": "Ultimate AI Game Hackathon",
+   "organiser": "Starfield Labs",
+   "category": "hackathon",
+   "payout": "Top prize: PS5 Pro + GTA VI (non-cash)",
+   "deadline": "2027-01-31",
+   "deadline_note": "Runs Nov 30, 2026 to Jan 31, 2027",
+   "eligibility": "Online; see event page for rules.",
+   "who": [
+    "developer",
+    "creator"
+   ],
+   "format": "online",
+   "url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+   "source": "Starfield Labs",
+   "opened": "2026-11-30",
+   "tags": [
+    "gaming"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "contextcon-meko",
+   "title": "ContextCon: Remember Everything",
+   "organiser": "Yugabyte (Meko), on HackerEarth",
+   "category": "hackathon",
+   "payout": "$10,000 total prize pool; $4,000 grand prize",
+   "cash_usd": 10000,
+   "deadline": "2027-01-17",
+   "deadline_note": "Jan 17, 2027, 11:59pm PT",
+   "eligibility": "Worldwide virtual hackathon, teams of 1-4, free to enter. Multi-agent apps using Meko.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://www.hackerearth.com/lp/challenges/contextcon",
+   "source": "HackerEarth",
+   "tags": [
+    "agents",
+    "memory"
+   ],
+   "city": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "hack-nation-8",
+   "title": "Hack-Nation Global AI Hackathon 8",
+   "organiser": "Hack-Nation",
+   "category": "hackathon",
+   "payout": "$30k+ in prizes, plus $200k+ in credits",
+   "cash_usd": 30000,
+   "deadline": "2027-02-27",
+   "deadline_note": "Event Feb 27-28, 2027; apply before (application needs approval)",
+   "eligibility": "Online from anywhere or at university hubs; no team or idea needed.",
+   "who": [
+    "developer",
+    "founder",
+    "student"
+   ],
+   "format": "hybrid",
+   "city": "Global hubs",
+   "url": "https://hack-nation.ai/",
+   "source": "Hack-Nation",
+   "tags": [
+    "AI"
+   ],
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "infineon-boss-battle",
+   "title": "Boss Battle in the AI Arena",
+   "organiser": "Infineon on Hackster",
+   "category": "competition",
+   "payout": "Total prize pool of $2,000",
+   "cash_usd": 2000,
+   "deadline": "2027-01-03",
+   "deadline_note": "Jan 3, 2027, 11:59pm PST",
+   "eligibility": "Edge-AI build on the PSOC Edge E84 AI kit (kit must be bought; free kits already given out). Check the rules for countries.",
+   "fee": "Free to enter (hardware kit required)",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://www.hackster.io/contests/infineon-boss-battle",
+   "source": "Hackster",
+   "tags": [
+    "edge AI",
+    "hardware"
+   ],
+   "city": null,
+   "opened": null,
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "circuitdigest-iot-ai-2026",
+   "title": "IoT and AI Inference Design Challenge 2026",
+   "organiser": "CircuitDigest with DigiKey",
+   "category": "competition",
+   "payout": "Reward pool worth Rs. 7,00,000 (cash prizes Rs. 1,00,000 · Rs. 60,000 · Rs. 40,000, plus hardware and goodies)",
+   "deadline": "2026-12-30",
+   "deadline_note": "Project ideas due Dec 30, 2026",
+   "eligibility": "Engineers, students and makers across India.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://circuitdigest.com/contest/iot-ai-inference-design-challenge-2026/",
+   "source": "CircuitDigest",
+   "tags": [
+    "edge AI",
+    "hardware",
+    "India"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "oobe-capital-agent-bounty",
+   "title": "Build an Autonomous Capital Agent on Solana",
+   "organiser": "OOBE Protocol (Superteam Earn)",
+   "category": "bounty",
+   "payout": "500 USDC total (125 / 75 / 50 / 60 / 40 + 150 USDC)",
+   "cash_usd": 500,
+   "deadline": "2026-12-24",
+   "deadline_note": "Dec 24, 2026, 22:59 UTC",
+   "eligibility": "Open bounty on Superteam Earn; AI agent on Solana.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://earn.superteam.fun/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
+   "source": "Superteam Earn",
+   "tags": [
+    "agents",
+    "web3 x AI"
+   ],
+   "city": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "openai-security-bug-bounty",
+   "title": "OpenAI Security Bug Bounty",
+   "organiser": "OpenAI (on Bugcrowd)",
+   "category": "bounty",
+   "payout": "Up to $30,000 for critical core-product bugs; exceptional findings up to $100,000, or $172,000 with bonuses",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Ongoing",
+   "eligibility": "Security researchers; follow the program rules on Bugcrowd.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties/",
+   "source": "OpenAI",
+   "tags": [
+    "security",
+    "bug bounty"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "google-ai-vrp",
+   "title": "Google AI Vulnerability Reward Program",
+   "organiser": "Google",
+   "category": "bounty",
+   "payout": "Up to $20,000 per report (e.g. S1 Rogue Actions on flagship products)",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Ongoing",
+   "eligibility": "Security researchers; Google Bug Hunters rules apply.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://bughunters.google.com/about/rules/google-friends/ai-vulnerability-reward-program-rules",
+   "source": "Google Bug Hunters",
+   "tags": [
+    "security",
+    "bug bounty"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "where-the-wild-features-are",
+   "title": "Where the Wild Features Are (literacy speech modeling)",
+   "organiser": "K-12 AI Infrastructure Program (DrivenData)",
+   "category": "bounty",
+   "payout": "$50,000 in prizes",
+   "cash_usd": 50000,
+   "deadline": "2027-01-19",
+   "deadline_note": "Model submissions close Jan 19, 2027; write-ups due Feb 8",
+   "eligibility": "Data-science competition; see official rules for eligibility.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
+   "source": "DrivenData",
+   "tags": [
+    "ML competition",
+    "audio"
+   ],
+   "city": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "fast-grants-ai-health",
+   "title": "Fast Grants: AI and Health (Cycle 2)",
+   "organiser": "Biswas Family Foundation",
+   "category": "grant",
+   "payout": "20 grants of $25K · 10 of $50K · 5 of $100K",
+   "cash_usd": 100000,
+   "deadline": "2026-12-15",
+   "deadline_note": "Applications Nov 15 - Dec 15, 2026",
+   "eligibility": "Researchers at academic institutions worldwide (undergrads with faculty sponsor, $25K tier only); paid to an eligible institution.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://www.biswasfamilyfoundation.org/science/fast-grants",
+   "source": "Biswas Family Foundation",
+   "tags": [
+    "research",
+    "health"
+   ],
+   "city": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "research-software-catalyst",
+   "title": "Research Software Catalyst Fund: Exploratory Grants",
+   "organiser": "Research Software Catalyst Fund",
+   "category": "grant",
+   "payout": "Award up to $50,000 for 3-6 months",
+   "cash_usd": 50000,
+   "deadline": "2026-12-31",
+   "deadline_note": "Dec 31, 2026",
+   "eligibility": "Worldwide; no institutional affiliation required. Research software and generative-AI tooling for science.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://researchsoftwarecatalyst.fund/apply/",
+   "source": "Research Software Catalyst Fund",
+   "tags": [
+    "open source",
+    "research"
+   ],
+   "city": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "openai-cybersecurity-grant",
+   "title": "OpenAI Cybersecurity Grant Program",
+   "organiser": "OpenAI",
+   "category": "grant",
+   "payout": "Part of a $1M program; funding or other support (amount per grant not stated)",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling",
+   "eligibility": "Practical applications of AI in defensive cybersecurity.",
+   "who": [
+    "developer",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://openai.com/index/openai-cybersecurity-grant-program/",
+   "source": "OpenAI",
+   "tags": [
+    "security"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "spiral-grants",
+   "title": "Spiral grants (open money, open intelligence)",
+   "organiser": "Spiral (Block)",
+   "category": "grant",
+   "payout": "Grant amounts not stated",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling",
+   "eligibility": "Developers, designers, PMs and researchers building open-source AI and bitcoin.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://spiral.xyz/",
+   "source": "Spiral",
+   "tags": [
+    "open source"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "mozilla-fellowship-2027",
+   "title": "Mozilla Foundation Fellowship 2027-2028",
+   "organiser": "Mozilla Foundation",
+   "category": "fellowship",
+   "payout": "Up to $125,000 for 12 months",
+   "deadline": "2026-12-17",
+   "deadline_note": "Letter of Intent due Dec 17, 2026, 11:59pm PT",
+   "eligibility": "Builders, founders and agitators with a public-benefit tech project; 10 Fellowships.",
+   "who": [
+    "developer",
+    "founder"
+   ],
+   "format": "online",
+   "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+   "source": "Mozilla Foundation",
+   "tags": [
+    "trustworthy AI"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "claude-corps-cohort-3",
+   "title": "Claude Corps Fellowship, Cohort 3",
+   "organiser": "Anthropic and CodePath",
+   "category": "fellowship",
+   "payout": "$85,000 salary + benefits for 12 months",
+   "deadline": "2027-02-28",
+   "deadline_note": "Apply by Feb 28, 2027",
+   "eligibility": "18+, early career; build AI tools inside a US nonprofit. No degree or coding background required.",
+   "who": [
+    "developer",
+    "student"
+   ],
+   "format": "in-person",
+   "city": "US nonprofits",
+   "url": "https://www.codepath.org/claude-corps",
+   "source": "CodePath",
+   "tags": [
+    "paid fellowship"
+   ],
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "cambridge-digital-minds-2027",
+   "title": "Cambridge Digital Minds Fellowship 2027",
+   "organiser": "Cambridge Digital Minds",
+   "category": "fellowship",
+   "payout": "£1,000 a week stipend for 12 weeks (£1,400 senior), plus £6,000 relocation",
+   "deadline": "2027-01-31",
+   "deadline_note": "Apply by Jan 31, 2027",
+   "eligibility": "Research on digital minds; Cambridge, May 17 - Aug 8, 2027 (remote possible).",
+   "who": [
+    "student",
+    "developer"
+   ],
+   "format": "hybrid",
+   "city": "Cambridge",
+   "url": "https://www.cambridgedigitalminds.org/fellowship",
+   "source": "Cambridge Digital Minds",
+   "tags": [
+    "AI research"
+   ],
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "z-fellows",
+   "title": "Z Fellows",
+   "organiser": "Z Fellows",
+   "category": "fellowship",
+   "payout": "Optional $10,000 investment (at a $1B valuation cap) + 1-week program",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling, no deadline",
+   "eligibility": "Anyone early in their journey, solo or with co-founders; no age restriction.",
+   "who": [
+    "founder",
+    "student",
+    "developer"
+   ],
+   "format": "hybrid",
+   "url": "https://www.zfellows.com/",
+   "source": "Z Fellows",
+   "tags": [
+    "accelerator"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "imagine-cup-2027",
+   "title": "Imagine Cup 2027",
+   "organiser": "Microsoft for Startups",
+   "category": "competition",
+   "payout": "$250K cash prize for the winner + $1M in startup credits",
+   "cash_usd": 250000,
+   "deadline": "2027-02-28",
+   "deadline_note": "Applications close Feb 28, 2027",
+   "eligibility": "Startups; see Award Force rules for founding-date and stage limits.",
+   "who": [
+    "founder",
+    "student"
+   ],
+   "format": "online",
+   "url": "https://imaginecup.microsoft.com/",
+   "source": "Microsoft",
+   "tags": [
+    "startup"
+   ],
+   "city": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "rolling": false,
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "cursor-ambassadors",
+   "title": "Cursor Ambassadors",
+   "organiser": "Cursor",
+   "category": "creator",
+   "payout": "Perks: free Cursor credits, nightly builds, meetup funding, merch",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "18+; host meetups/hackathons, help users, moderate forums. Limited spots.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://cursor.com/ambassadors",
+   "source": "Cursor",
+   "tags": [
+    "ambassador"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "claude-community-ambassadors",
+   "title": "Claude Community Ambassadors",
+   "organiser": "Anthropic",
+   "category": "creator",
+   "payout": "Monthly API credits, event funding, swag, early access",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Organizers and builders who run local Claude developer communities.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://claude.com/community/ambassadors",
+   "source": "Anthropic",
+   "tags": [
+    "ambassador"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "elevenlabs-ambassadors",
+   "title": "ElevenLabs Ambassador Program",
+   "organiser": "ElevenLabs",
+   "category": "creator",
+   "payout": "Community Builder: event funding · Content Creator: earn from your content",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "Creators and community builders who host events or publish tutorials.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://elevenlabs.io/ambassador",
+   "source": "ElevenLabs",
+   "tags": [
+    "ambassador",
+    "content"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "elevenlabs-creator-partner",
+   "title": "ElevenLabs Creator Partner Program",
+   "organiser": "ElevenLabs",
+   "category": "creator",
+   "payout": "Cash and credits when content hits performance milestones; Pro plan to start",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Rolling applications",
+   "eligibility": "AI creators making content with ElevenLabs.",
+   "who": [
+    "creator",
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://elevenlabs.io/cpp",
+   "source": "ElevenLabs",
+   "tags": [
+    "creator program",
+    "content"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 200,
+   "link_ok": true
+  },
+  {
+   "id": "ui-ai-agent-builders-study",
+   "title": "Developer User Research: people who build AI agents",
+   "organiser": "User Interviews (researcher listing)",
+   "category": "research",
+   "payout": "$150 gift card (about 30 min/day for 5 working days + 45-min interview)",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open until filled (no date stated)",
+   "eligibility": "Hands-on experience building AI agents and an Azure subscription.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://www.userinterviews.com/projects/z-f_rM4ASg/apply",
+   "source": "User Interviews",
+   "tags": [
+    "paid study"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 403
+  },
+  {
+   "id": "ui-ai-agents-in-dev",
+   "title": "Using AI agents in software development (unmoderated task)",
+   "organiser": "User Interviews (researcher listing)",
+   "category": "research",
+   "payout": "$50 gift card for a 30-minute task",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open until filled (no date stated)",
+   "eligibility": "Developers who use AI agents in software projects.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://www.userinterviews.com/projects/TddqP4gpQw/apply",
+   "source": "User Interviews",
+   "tags": [
+    "paid study"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 403
+  },
+  {
+   "id": "ui-software-devs-ai-research",
+   "title": "Seeking Software Developers / Engineers for AI research",
+   "organiser": "User Interviews (researcher listing)",
+   "category": "research",
+   "payout": "$80 per hour via Stripe or Wise",
+   "deadline": null,
+   "rolling": true,
+   "deadline_note": "Open until filled (no date stated)",
+   "eligibility": "Software developers contributing expertise to AI research, remote, own schedule.",
+   "who": [
+    "developer"
+   ],
+   "format": "online",
+   "url": "https://www.userinterviews.com/projects/ezhyYcS5Og/apply",
+   "source": "User Interviews",
+   "tags": [
+    "paid study"
+   ],
+   "city": null,
+   "cash_usd": null,
+   "opened": null,
+   "fee": "Free to enter",
+   "added": "2026-12-14",
+   "verified": "2026-12-14",
+   "link_checked": "2026-12-14",
+   "link_status": 403
+  }
+ ]
+}

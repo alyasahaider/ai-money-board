@@ -1,0 +1,361 @@
+{
+ "1799092": {
+  "t": "AI Vibeathon 1.0",
+  "org": "ECHO ENGINEERS",
+  "end": "2026-12-19T17:00:00+05:30",
+  "region": "hybrid",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/ai-vibeathon-2026-promptwars-echo-engineers-echo-engineers-1799092",
+  "prizes": [
+   {
+    "rank": "Winner ( Offline )",
+    "cash": 25000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "1st Runner up ( Offline )",
+    "cash": 10000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "2nd Runner up ( Offline )",
+    "cash": 5000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Winner ( Online )",
+    "cash": 5000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "1st Runner up ( Online )",
+    "cash": 3500,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "2nd Runner up ( Online )",
+    "cash": 1500,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "Delhi",
+  "elig": "Students and Working Professionals Team Size: 1&ndash;4 Members Total Prize Pool: ₹20,000 Participation: Certificates for all participants Stages and Timelines Registration This is the first step of your journey! Participants must register through Unstop, eith",
+  "filters": "Engineering Students,Postgraduate,Undergraduate,Management,Arts, Commerce, Sciences & Others",
+  "regn": "{\"opportunity_id\":1799092,\"start_regn_dt\":\"2026-11-06T00:00:00+05:30\",\"end_regn_dt\":\"2026-12-17T21:00:00+05:30\",\"show_deadline\":1,\"min_team_size\":1,\"max_team_size\":4,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1826401": {
+  "t": "AI CodeStorm 2026 ",
+  "org": "Proton Solutions",
+  "end": "2027-01-31T00:01:00+05:30",
+  "region": "online",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-1826401",
+  "prizes": [
+   {
+    "rank": "First",
+    "cash": 10000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Second",
+    "cash": 8000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Third",
+    "cash": 6000,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "",
+  "elig": "",
+  "filters": "Experienced Professionals,Engineering Students,Postgraduate,Undergraduate,Fresher",
+  "regn": "{\"opportunity_id\":1826401,\"start_regn_dt\":\"2026-11-25T00:00:00+05:30\",\"end_regn_dt\":\"2026-12-31T00:00:00+05:30\",\"show_deadline\":1,\"min_team_size\":1,\"max_team_size\":2,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1829674": {
+  "t": "AI Agent Development & Enhancement Hackathon",
+  "org": "Proton Solutions",
+  "end": "2026-12-19T00:00:00+05:30",
+  "region": "online",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674",
+  "prizes": [
+   {
+    "rank": "First",
+    "cash": 10000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Second",
+    "cash": 8000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Third",
+    "cash": 6000,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "",
+  "elig": "",
+  "filters": "All",
+  "regn": "{\"opportunity_id\":1829674,\"start_regn_dt\":\"2026-11-27T00:00:00+05:30\",\"end_regn_dt\":\"2026-12-19T00:00:00+05:30\",\"show_deadline\":1,\"min_team_size\":1,\"max_team_size\":2,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1832010": {
+  "t": "AI QUEST 10 | The Ultimate AI Challenge by BuildHub",
+  "org": "BuildHub",
+  "end": "2026-12-20T12:00:00+05:30",
+  "region": "online",
+  "paid": false,
+  "url": "https://unstop.com/quiz/ai-quest-10-the-ultimate-ai-challenge-by-buildhub-buildhub-1832010",
+  "prizes": [
+   {
+    "rank": "1st Prize",
+    "cash": 7000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "2nd Prize",
+    "cash": 4000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "3rd Prize",
+    "cash": 3000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "BuildHub Tech Goodies Pack",
+    "cash": null,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Free Domain Reward",
+    "cash": null,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "",
+  "elig": "Online Participation: Individual Quiz: 10 Questions Organizer: BuildHub Ready to take the challenge? 10 Questions. Smart Minds. Big Rewards. Join AI QUEST 10 and prove your AI mindset! Organized by BuildHub.",
+  "filters": "All",
+  "regn": "{\"opportunity_id\":1832010,\"start_regn_dt\":\"2026-11-28T00:00:00+05:30\",\"end_regn_dt\":\"2026-12-20T12:00:00+05:30\",\"show_deadline\":1,\"min_team_size\":1,\"max_team_size\":2,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1833609": {
+  "t": "Genisys - World's Largest Agentic AI Hackathon",
+  "org": "Malaviya National Institute of Technology (MNIT), Jaipur",
+  "end": "2027-01-17T08:00:00+05:30",
+  "region": "offline",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+  "prizes": [
+   {
+    "rank": "1-6",
+    "cash": 1000000,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "Jaipur",
+  "elig": "",
+  "filters": "All",
+  "regn": "{\"opportunity_id\":1833609,\"start_regn_dt\":\"2026-11-29T00:00:00+05:30\",\"end_regn_dt\":\"2026-12-22T23:59:00+05:30\",\"show_deadline\":1,\"min_team_size\":2,\"max_team_size\":5,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1839499": {
+  "t": "Winter Data Science Hackathon ",
+  "org": "Gradient Learnings",
+  "end": "2027-01-03T23:59:00+05:30",
+  "region": "online",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/winter-data-science-hackathon-gradient-learnings-1839499",
+  "prizes": [
+   {
+    "rank": "Winner ",
+    "cash": 30000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "1st Runner-Up",
+    "cash": 15000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": " 2nd Runner-Up",
+    "cash": 5000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "In-Kind Price Worth",
+    "cash": 100000,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "",
+  "elig": "",
+  "filters": "All",
+  "regn": "{\"opportunity_id\":1839499,\"start_regn_dt\":\"2026-12-02T11:00:00+05:30\",\"end_regn_dt\":\"2027-01-03T12:00:00+05:30\",\"show_deadline\":1,\"min_team_size\":1,\"max_team_size\":2,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1840412": {
+  "t": "OfEd Agent Engineering Hackathon 2027: Data, Evals & Optimisation – Build and Measure AI Agents",
+  "org": "Ofpeople Foundation",
+  "end": "2027-01-27T23:00:00+05:30",
+  "region": "online",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+  "prizes": [
+   {
+    "rank": "1",
+    "cash": 10000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "2",
+    "cash": 6000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "3",
+    "cash": 4000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Best Tamil / Indic-language agent",
+    "cash": 2500,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Best social-impact agent",
+    "cash": 2500,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "",
+  "elig": "",
+  "filters": "Engineering Students,Postgraduate,Undergraduate,Fresher,Management,Medical,Law,Arts, Commerce, Sciences & Others",
+  "regn": "{\"opportunity_id\":1840412,\"start_regn_dt\":\"2026-12-02T00:00:00+05:30\",\"end_regn_dt\":\"2027-01-18T00:00:00+05:30\",\"show_deadline\":1,\"min_team_size\":1,\"max_team_size\":4,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1842005": {
+  "t": "Interloop AI Hackathon ",
+  "org": "Interloop Consulting",
+  "end": "2027-01-10T00:00:00+05:30",
+  "region": "offline",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+  "prizes": [
+   {
+    "rank": "Grand Champion",
+    "cash": 50000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "First Runner-Up",
+    "cash": 30000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Additional Rewards",
+    "cash": 100000,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "Gurgaon",
+  "elig": "Catalyst by Zoho",
+  "filters": "Engineering Students,Undergraduate",
+  "regn": "{\"opportunity_id\":1842005,\"start_regn_dt\":\"2026-12-04T00:00:00+05:30\",\"end_regn_dt\":\"2027-01-10T00:00:00+05:30\",\"show_deadline\":1,\"min_team_size\":2,\"max_team_size\":4,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1847292": {
+  "t": "CGCU AgentForge 2027 – Building the Future of Enterprise AI & Autonomous Systems",
+  "org": "CGC University Mohali",
+  "end": "2027-01-15T00:00:00+05:30",
+  "region": "offline",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-autonomous-systems-cgc-university-mohali-1847292",
+  "prizes": [
+   {
+    "rank": "First Prize ( Indian National Category) ",
+    "cash": 100000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Second Prize ( Indian National Category) ",
+    "cash": 50000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "First Prize (International Project Category) ",
+    "cash": 5000,
+    "cur": "fa-dollar"
+   },
+   {
+    "rank": "Second Prize (International Project Category)",
+    "cash": 3000,
+    "cur": "fa-dollar"
+   }
+  ],
+  "city": "Mohali",
+  "elig": "",
+  "filters": "Engineering Students,Postgraduate,Undergraduate,Management,Arts, Commerce, Sciences & Others",
+  "regn": "{\"opportunity_id\":1847292,\"start_regn_dt\":\"2026-12-07T00:00:00+05:30\",\"end_regn_dt\":\"2027-01-15T00:00:00+05:30\",\"show_deadline\":1,\"min_team_size\":1,\"max_team_size\":5,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1852831": {
+  "t": "AI AGENT HACKATHON 2026",
+  "org": "Cosmicraft Labs",
+  "end": "2026-12-27T20:00:00+05:30",
+  "region": "online",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
+  "prizes": [
+   {
+    "rank": "Winner",
+    "cash": 25000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Runner Up",
+    "cash": 15000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "Best UI/UX Designer",
+    "cash": 10000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "All Participants",
+    "cash": null,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "",
+  "elig": "",
+  "filters": "All",
+  "regn": "{\"opportunity_id\":1852831,\"start_regn_dt\":\"2026-12-10T10:00:00+05:30\",\"end_regn_dt\":\"2026-12-25T23:59:00+05:30\",\"show_deadline\":1,\"min_team_size\":1,\"max_team_size\":4,\"work_location_type\":\"city\",\"eligi"
+ },
+ "1853619": {
+  "t": "Neural Nexus AI/ML Hackathon | Elevate 3.0",
+  "org": "Vijaybhoomi University",
+  "end": "2027-01-10T17:00:00+05:30",
+  "region": "offline",
+  "paid": false,
+  "url": "https://unstop.com/hackathons/neural-nexus-aiml-hackathon-elevate-30-elevate-30-vijaybhoomi-university-1853619",
+  "prizes": [
+   {
+    "rank": "1st",
+    "cash": 40000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "2nd",
+    "cash": 25000,
+    "cur": "fa-rupee"
+   },
+   {
+    "rank": "3rd",
+    "cash": 15000,
+    "cur": "fa-rupee"
+   }
+  ],
+  "city": "Karjat",
+  "elig": "Each team must consist of 2&ndash;5 members. Participants can form teams with students from different colleges, universities, courses and specialisations. Participation is open to students across disciplines. Working professionals are not eligible to participa",
+  "filters": "All",
+  "regn": "{\"opportunity_id\":1853619,\"start_regn_dt\":\"2026-12-10T00:00:00+05:30\",\"end_regn_dt\":\"2026-12-22T23:59:00+05:30\",\"show_deadline\":1,\"min_team_size\":2,\"max_team_size\":5,\"work_location_type\":\"city\",\"eligi"
+ }
+}

@@ -1,0 +1,57 @@
+name: Submit an opportunity
+description: Suggest an open hackathon, bounty, grant, fellowship, creator programme, paid study or competition for AI builders.
+title: "[Submit] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! We list only opportunities that are **open now**, **free to enter**, and show the payout on an **official page**. Credits programmes go to startupcredits.fyi instead.
+  - type: input
+    id: title
+    attributes: { label: Name of the opportunity }
+    validations: { required: true }
+  - type: input
+    id: organiser
+    attributes: { label: Organiser }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Hackathon, Bounty or challenge, Grant, Fellowship or accelerator (funded or stipend), Creator or ambassador programme, Paid beta test or user research, Competition or award]
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Official URL, description: The organiser's own page or the platform listing (Devpost, Unstop, etc.) }
+    validations: { required: true }
+  - type: input
+    id: payout
+    attributes: { label: Payout exactly as stated, placeholder: "$25,000 in cash" }
+    validations: { required: true }
+  - type: input
+    id: deadline
+    attributes: { label: Deadline (with time zone), placeholder: "2027-01-31 11:59pm PT, or Rolling" }
+    validations: { required: true }
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who can apply
+      multiple: true
+      options: [Developers, Founders, Creators, Students]
+  - type: input
+    id: format
+    attributes: { label: Format, placeholder: "Online, or in person in Bengaluru" }
+  - type: textarea
+    id: eligibility
+    attributes: { label: Eligibility in one or two lines }
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It is free to enter (no entry or application fee)
+          required: true
+        - label: It is open now and the deadline is in the future
+          required: true
+        - label: I am the organiser (optional, helps us verify faster)

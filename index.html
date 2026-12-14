@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Money Board: open hackathons, bounties, grants and paid programmes for AI builders</title>
+<meta name="description" content="Open prizes, bounties, grants, fellowships and paid programmes for developers, indie hackers, founders and creators building with AI. Every entry is free to enter and checked against its official page.">
+<meta property="og:title" content="AI Money Board">
+<meta property="og:description" content="Open prizes, bounties, grants and paid programmes for people building with AI. Sorted by deadline.">
+<meta name="theme-color" content="#0b0d12">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>$</text></svg>">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="logo">$</span> AI Money Board</div>
+    <nav class="toplinks">
+      <a href="#advertise">Advertise</a>
+      <a id="submitLink" href="#submit">Submit</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">For developers, indie hackers, founders and creators building with AI</p>
+    <h1><span id="total">$0</span> in open prizes and grants</h1>
+    <p class="rule" id="totalRule">Counts only cash amounts stated in US dollars on official pages. Prize pools are counted in full, grants at one top award. Rupee, euro and other amounts, credits, hardware, stipends, investments and bug bounties are listed but not added.</p>
+    <p class="stats"><span id="countOpen">0</span> open opportunities · <span id="countWeek">0</span> closing this week · every entry free to enter · last checked <span id="updated"></span></p>
+  </section>
+
+  <section class="controls" aria-label="Filters">
+    <div class="views" role="tablist">
+      <button class="view active" data-view="all" role="tab">All open</button>
+      <button class="view" data-view="week" role="tab">Closing this week</button>
+      <button class="view" data-view="new" role="tab">New this week</button>
+    </div>
+    <input id="search" type="search" placeholder="Search: agents, voice, Solana, India..." autocomplete="off" aria-label="Search">
+    <div class="chips" id="cats" aria-label="Categories"></div>
+    <div class="filters">
+      <label>Who <select id="who"><option value="">Anyone</option><option value="developer">Developers</option><option value="founder">Founders</option><option value="creator">Creators</option><option value="student">Students</option></select></label>
+      <label>Format <select id="format"><option value="">Any</option><option value="online">Online</option><option value="in-person">In person</option><option value="hybrid">Hybrid</option></select></label>
+      <label>Sort <select id="sort"><option value="deadline">Deadline (soonest)</option><option value="cash">Biggest USD cash</option><option value="new">Newest</option></select></label>
+      <label class="check"><input type="checkbox" id="cashOnly"> USD cash only</label>
+    </div>
+  </section>
+
+  <aside class="sponsors" aria-label="Sponsors">
+    <div class="sponsors-head"><span>Sponsors</span><a href="#advertise">Put your programme here</a></div>
+    <div class="slots" id="slots"></div>
+  </aside>
+
+  <p class="resultline"><span id="resultCount"></span> <button id="reset" class="linkbtn" hidden>Clear filters</button></p>
+  <section id="list" class="list" aria-live="polite"></section>
+
+  <section class="credits">
+    <div>
+      <h2>Looking for free cloud and AI credits?</h2>
+      <p>We don't list credits here. startupcredits.fyi tracks 270+ credit programmes from cloud, AI and devtool companies.</p>
+    </div>
+    <a class="btn" href="https://startupcredits.fyi" target="_blank" rel="noopener">Browse startupcredits.fyi</a>
+  </section>
+
+  <section id="advertise" class="advertise">
+    <h2>Advertise to AI builders</h2>
+    <p>Running a hackathon, bounty, grant or builder programme? Book one of 8 sponsor spots. Your logo, one line and a link sit above every listing, on desktop and mobile.</p>
+    <ul>
+      <li>8 spots, shown in the order booked</li>
+      <li>Weekly or monthly bookings</li>
+      <li>Listings themselves stay free and unpaid. Sponsors never change the order of the list.</li>
+    </ul>
+    <a class="btn" id="adMail" href="mailto:YOUR_EMAIL@example.com?subject=Sponsor%20spot%20on%20AI%20Money%20Board">Email to book a spot</a>
+  </section>
+
+  <section id="submit" class="submit">
+    <h2>Know an open opportunity?</h2>
+    <p>Send it in with the official link. We only list things that are free to enter, open now and show the payout on an official page.</p>
+    <a class="btn ghost" id="submitBtn" href="#">Submit an opportunity</a>
+    <button class="btn ghost" id="csv">Download as CSV</button>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Every entry was checked against its official page on the date shown. Amounts are copied as stated. Always read the official rules before you apply. Nothing here charges an entry fee; if a listing asks you to pay to enter, tell us.</p>
+  <p>Not affiliated with any organiser listed. Data in <code>data/opportunities.json</code>.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
