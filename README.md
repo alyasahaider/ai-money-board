@@ -17,14 +17,13 @@ No build step, no framework, no API keys. It's just `index.html`, `assets/` and 
    - **Or with git:**
      ```bash
      cd ai-money-board
-     git remote add origin https://github.com/YOUR_GITHUB_USER/ai-money-board.git
+     git remote add origin https://github.com/alyasahaider/ai-money-board.git
      git push -u origin main
      ```
 4. In the repo, go to **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, branch **main**, folder **/ (root)**, then **Save**.
-5. Wait about a minute. Your site is live at `https://YOUR_GITHUB_USER.github.io/ai-money-board/`.
+5. Wait about a minute. Your site is live at `https://alyasahaider.github.io/ai-money-board/`.
 6. Open `assets/app.js` and edit the two lines at the top:
-   - `repo:` your `username/ai-money-board` (this powers the Submit button)
-   - `adEmail:` the email that sponsors should write to
+   - `repo:` set to `alyasahaider/ai-money-board`. The Submit button opens a new issue with the submission form, and the sponsor button opens a new issue titled "[Sponsor] Book a sponsor spot".
 7. Turn on the weekly job: go to **Settings → Actions → General → Workflow permissions**, choose **Read and write permissions** and save. Then open **Actions → Weekly refresh → Run workflow** once to test it.
 
 Optional: you can use a custom domain under Settings → Pages → Custom domain. A domain costs money; GitHub Pages hosting is free.

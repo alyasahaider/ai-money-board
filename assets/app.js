@@ -1,8 +1,7 @@
 /* AI Money Board: plain JavaScript, no build step. */
 var CONFIG = {
-  // Change these two lines after you fork the repo.
-  repo: "YOUR_GITHUB_USER/ai-money-board",
-  adEmail: "YOUR_EMAIL@example.com",
+  // GitHub repo that receives submissions and sponsor requests (as issues).
+  repo: "alyasahaider/ai-money-board",
   // Paid sponsors. Leave a slot as null to show "Open: book this spot".
   // Example: { name: "Acme AI", line: "$50K agent bounty", url: "https://example.com" }
   sponsors: [null, null, null, null, null, null, null, null]
@@ -190,7 +189,9 @@ function bind() {
   $("csv").addEventListener("click", downloadCsv);
   var issue = "https://github.com/" + CONFIG.repo + "/issues/new?template=submit-opportunity.yml";
   $("submitBtn").href = issue;
-  $("adMail").href = "mailto:" + CONFIG.adEmail + "?subject=" + encodeURIComponent("Sponsor spot on AI Money Board");
+  $("adMail").href = "https://github.com/" + CONFIG.repo + "/issues/new?title=" + encodeURIComponent("[Sponsor] Book a sponsor spot");
+  $("adMail").target = "_blank";
+  $("adMail").rel = "noopener";
 }
 
 fetch("data/opportunities.json", { cache: "no-cache" })
